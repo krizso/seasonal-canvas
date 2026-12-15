@@ -1,0 +1,19 @@
+type: custom:seasonal-canvas
+mode: overlay
+scene: winter
+max_fps: 24
+intensity: 0.6
+
+accumulation:
+  enabled: true
+  max_height: 24
+
+snowfall:
+  mode: scheduled
+  duration_minutes: [45, 90]
+  pause_minutes: [60, 180]
+
+snow_removal:
+  enabled: true
+  interval_minutes: 60
+  speed: 1.0
