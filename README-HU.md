@@ -4,6 +4,20 @@
 
 A Seasonal Canvas teljes képernyős hóesést ad a Home Assistant kiválasztott dashboardnézetéhez. A kártyák közben kattinthatók. Alul hótakaró gyűlik össze, amit a figura két menetben takarít el.
 
+## A téli jelenet képekben
+
+**Teljes képernyős hóesés**
+
+![Teljes képernyős hóesés](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-snowfall.webp)
+
+**Felgyűlt hótakaró a dashboard alján**
+
+![Felgyűlt hótakaró a dashboard alján](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-accumulation.webp)
+
+**A figura lapátolja a felgyűlt havat**
+
+![A figura lapátolja a felgyűlt havat](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-shoveler.webp)
+
 ## Kézi telepítés
 
 1. A ZIP-ből másold a `dist/seasonal-canvas.js` fájlt a Home Assistant `/config/www/seasonal-canvas/seasonal-canvas.js` útvonalára.

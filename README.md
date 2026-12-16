@@ -6,6 +6,20 @@ Seasonal Canvas adds a full-viewport winter effect to a Home Assistant dashboard
 
 [Magyar telepítési útmutató](README-HU.md)
 
+## Winter preview
+
+**Fullscreen snowfall**
+
+![Fullscreen snowfall](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-snowfall.webp)
+
+**Snow building up at the bottom of the dashboard**
+
+![Snow building up at the bottom of the dashboard](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-accumulation.webp)
+
+**The shoveler clearing accumulated snow**
+
+![The shoveler clearing accumulated snow](https://raw.githubusercontent.com/krizso/seasonal-canvas/main/screenshots/winter-shoveler.webp)
+
 ## Manual installation
 
 1. Copy `dist/seasonal-canvas.js` from the ZIP to `/config/www/seasonal-canvas/seasonal-canvas.js` on your Home Assistant instance.
